@@ -1,7 +1,9 @@
 {
   "p-b-l-s-d-nrc-laico": {
     "label": "P.B.L.S.D. NRC Laico",
-    "aliases": ["P.B.L.S.D. NRC Laico"],
+    "aliases": [
+      "P.B.L.S.D. NRC Laico"
+    ],
     "titulo": "P.B.L.S.D. Laico",
     "hours": 4,
     "price_base": 60.0,
@@ -13,11 +15,28 @@
     "pay_rate": "https://buy.stripe.com/5kQ7sLeNw5eq1ct7BJeZ20N",
     "description": "Fornisce le competenze teorico-pratiche per la gestione dell'emergenza pediatrica. Include le manovre di rianimazione cardiopolmonare (RCP) e l'uso del defibrillatore (DAE) nel lattante e nel bambino.",
     "link_info": "https://www.med-training.org/scopri-il-nostro-calendario-corsi/pblsd",
-    "link_programma": "https://www.med-training.org/s/PBLSD-p73b.pdf"
+    "link_programma": "https://www.med-training.org/s/PBLSD-p73b.pdf",
+    "target_audience": [
+      "Personale laico",
+      "Operatori non sanitari",
+      "Persone interessate alla gestione delle emergenze pediatriche"
+    ],
+    "prerequisites": [],
+    "training_method": "Formazione teorico-pratica con spiegazioni, dimostrazioni ed esercitazioni coerenti con gli argomenti del corso.",
+    "certificate_type": "Certificato National Rescue Council (NRC)",
+    "learning_outcomes": [
+      "Riconoscere una situazione di emergenza pediatrica",
+      "Conoscere le procedure fondamentali di rianimazione cardiopolmonare",
+      "Apprendere l’utilizzo del defibrillatore DAE nel lattante e nel bambino"
+    ],
+    "course_level": "Laico",
+    "language": "it"
   },
   "r-c-p-u-d-laico": {
     "label": "R.C.P.U. – D Laico",
-    "aliases": ["R.C.P.U. -D Laico"],
+    "aliases": [
+      "R.C.P.U. -D Laico"
+    ],
     "titulo": "B.L.S.D Laico",
     "hours": 4,
     "price_base": 60.0,
@@ -29,11 +48,28 @@
     "pay_rate": "https://buy.stripe.com/5kQ7sLeNw5eq1ct7BJeZ20N",
     "description": "Fornisce le competenze fondamentali per il riconoscimento dell'arresto cardiaco nell'adulto. Addestra all'esecuzione della rianimazione cardiopolmonare (RCP) e all'utilizzo in sicurezza del defibrillatore (DAE).",
     "link_info": "https://www.med-training.org/scopri-il-nostro-calendario-corsi/basic-life-support-defibrillation",
-    "link_programma": "https://www.med-training.org/s/RCPUD-massaggiatore-LAICO.pdf"
+    "link_programma": "https://www.med-training.org/s/RCPUD-massaggiatore-LAICO.pdf",
+    "target_audience": [
+      "Personale laico",
+      "Operatori non sanitari",
+      "Addetti al primo intervento"
+    ],
+    "prerequisites": [],
+    "training_method": "Formazione teorico-pratica con spiegazioni, dimostrazioni ed esercitazioni coerenti con gli argomenti del corso.",
+    "certificate_type": "Certificato National Rescue Council (NRC)",
+    "learning_outcomes": [
+      "Riconoscere i segni di un arresto cardiaco nell’adulto",
+      "Eseguire le manovre di rianimazione cardiopolmonare di base",
+      "Utilizzare il defibrillatore DAE in sicurezza"
+    ],
+    "course_level": "Base – Laico",
+    "language": "it"
   },
   "r-c-p-u-d-laico-aggiornamento": {
     "label": "R.C.P.U. – D Laico Aggiornamento",
-    "aliases": ["R.C.P.U. -D Laico Aggiornamento"],
+    "aliases": [
+      "R.C.P.U. -D Laico Aggiornamento"
+    ],
     "titulo": "B.L.S.D Laico Aggiornamento",
     "hours": 2,
     "price_base": 30.0,
@@ -45,11 +81,27 @@
     "pay_rate": "https://buy.stripe.com/5kQ7sLeNw5eq1ct7BJeZ20N",
     "description": "Corso di retraining per il mantenimento delle abilità di base per il personale laico. Consente di ripassare le manovre di rianimazione cardiopolmonare (RCP) e le procedure di utilizzo del defibrillatore (DAE).",
     "link_info": "https://www.med-training.org/scopri-il-nostro-calendario-corsi/basic-life-support-defibrillation",
-    "link_programma": "https://www.med-training.org/s/RCPUD-massaggiatore-LAICO.pdf"
+    "link_programma": "https://www.med-training.org/s/RCPUD-massaggiatore-LAICO.pdf",
+    "target_audience": [
+      "Personale laico già formato",
+      "Operatori non sanitari che necessitano di retraining"
+    ],
+    "prerequisites": [],
+    "training_method": "Formazione teorico-pratica con spiegazioni, dimostrazioni ed esercitazioni coerenti con gli argomenti del corso.",
+    "certificate_type": "Certificato National Rescue Council (NRC)",
+    "learning_outcomes": [
+      "Rivedere le sequenze di rianimazione cardiopolmonare",
+      "Consolidare le abilità pratiche di base",
+      "Ripassare le procedure di utilizzo del DAE"
+    ],
+    "course_level": "Aggiornamento – Laico",
+    "language": "it"
   },
   "r-c-p-u-d-sanitario-aggiornamento-3-ore": {
     "label": "R.C.P.U. – D Sanitario Aggiornamento 3 ore",
-    "aliases": ["R.C.P.U. -D Sanitario Aggiornamento 3 ore"],
+    "aliases": [
+      "R.C.P.U. -D Sanitario Aggiornamento 3 ore"
+    ],
     "titulo": "B.L.S.D Sanitario Aggiornamento 3 ore",
     "hours": 3,
     "price_base": 70.0,
@@ -61,11 +113,27 @@
     "pay_rate": "https://buy.stripe.com/5kQ7sLeNw5eq1ct7BJeZ20N",
     "description": "Corso di retraining specifico per i professionisti sanitari. Finalizzato al mantenimento e all'aggiornamento pratico delle competenze nella rianimazione cardiopolmonare di base e nell'uso del DAE.",
     "link_info": "https://www.med-training.org/scopri-il-nostro-calendario-corsi/basic-life-support-defibrillation",
-    "link_programma": "https://www.med-training.org/s/RCPUD-massaggiatore-LAICO.pdf"
+    "link_programma": "https://www.med-training.org/s/RCPUD-massaggiatore-LAICO.pdf",
+    "target_audience": [
+      "Professionisti sanitari",
+      "Personale sanitario già formato"
+    ],
+    "prerequisites": [],
+    "training_method": "Formazione teorico-pratica con spiegazioni, dimostrazioni ed esercitazioni coerenti con gli argomenti del corso.",
+    "certificate_type": "Certificato National Rescue Council (NRC)",
+    "learning_outcomes": [
+      "Aggiornare le competenze di RCP di base",
+      "Consolidare l’utilizzo del DAE",
+      "Mantenere la corretta sequenza operativa nelle emergenze cardiorespiratorie"
+    ],
+    "course_level": "Aggiornamento – Sanitario",
+    "language": "it"
   },
   "r-c-p-u-d-sanitario-5-ore": {
     "label": "R.C.P.U. – D Sanitario 5 ore",
-    "aliases": ["R.C.P.U. -D Sanitario 5 ore"],
+    "aliases": [
+      "R.C.P.U. -D Sanitario 5 ore"
+    ],
     "titulo": "B.L.S.D Sanitario 5 ore",
     "hours": 5,
     "price_base": 115.0,
@@ -77,43 +145,93 @@
     "pay_rate": "https://buy.stripe.com/5kQ7sLeNw5eq1ct7BJeZ20N",
     "description": "Formazione specifica per operatori sanitari sulle emergenze cardiorespiratorie. Include l'addestramento teorico e pratico alla RCP di alta qualità, l'uso del DAE e le tecniche di ventilazione assistita.",
     "link_info": "https://www.med-training.org/scopri-il-nostro-calendario-corsi/basic-life-support-defibrillation",
-    "link_programma": "https://www.med-training.org/s/RCPUD-massaggiatore-LAICO.pdf"
+    "link_programma": "https://www.med-training.org/s/RCPUD-massaggiatore-LAICO.pdf",
+    "target_audience": [
+      "Medici",
+      "Infermieri",
+      "Professionisti sanitari"
+    ],
+    "prerequisites": [],
+    "training_method": "Formazione teorico-pratica con spiegazioni, dimostrazioni ed esercitazioni coerenti con gli argomenti del corso.",
+    "certificate_type": "Certificato National Rescue Council (NRC)",
+    "learning_outcomes": [
+      "Applicare manovre di RCP di alta qualità",
+      "Utilizzare il DAE e i presidi di supporto previsti",
+      "Integrare ventilazione assistita e rianimazione di base"
+    ],
+    "course_level": "Base – Sanitario",
+    "language": "it"
   },
   "als-esecutore": {
     "label": "ALS Esecutore",
-    "aliases": ["ALS Esecutore"],
+    "aliases": [
+      "ALS Esecutore"
+    ],
     "titulo": "ALS Esecutore",
     "hours": 16,
-    "price_base": 550.0,
-    "vat": 121,
-    "total": 671.0,
+    "price_base": 500.0,
+    "vat": 110,
+    "total": 610.0,
     "note": "A persona",
     "pay_full": "https://buy.stripe.com/dR6aFc6P30iya6k6pv",
     "pay_acconto": "https://buy.stripe.com/00w6oG8r21nQefzejX4801x",
     "pay_rate": "https://buy.stripe.com/5kQ7sLeNw5eq1ct7BJeZ20N",
     "description": "Fornisce competenze avanzate per la gestione del paziente adulto in arresto cardiaco o pre-arresto. Include il riconoscimento dei ritmi, la somministrazione di farmaci e la gestione avanzata delle vie aeree.",
     "link_info": "https://www.med-training.org/scopri-il-nostro-calendario-corsi/advanced-life-support",
-    "link_programma": "https://www.med-training.org/s/ALS-r2bt.pdf"
+    "link_programma": "https://www.med-training.org/s/ALS-r2bt.pdf",
+    "target_audience": [
+      "Medici",
+      "Infermieri",
+      "Professionisti sanitari coinvolti nella gestione delle emergenze"
+    ],
+    "prerequisites": [],
+    "training_method": "Formazione teorico-pratica con spiegazioni, dimostrazioni ed esercitazioni coerenti con gli argomenti del corso.",
+    "certificate_type": "Certificato National Rescue Council (NRC)",
+    "learning_outcomes": [
+      "Riconoscere e interpretare i principali ritmi cardiaci",
+      "Contribuire alla gestione avanzata delle vie aeree",
+      "Applicare protocolli avanzati nella gestione dell’arresto cardiaco"
+    ],
+    "course_level": "Avanzato – Sanitario",
+    "language": "it"
   },
   "als-istruttore": {
     "label": "ALS Istruttore",
-    "aliases": ["ALS Istruttore"],
+    "aliases": [
+      "ALS Istruttore"
+    ],
     "titulo": "ALS Istruttore",
     "hours": 8,
-    "price_base": 550.0,
-    "vat": 121,
-    "total": 671.0,
+    "price_base": 500.0,
+    "vat": 110,
+    "total": 610.0,
     "note": "A persona",
     "pay_full": "https://buy.stripe.com/fZu3cu9v6c2u2wRejX4801y",
     "pay_acconto": "https://buy.stripe.com/00w6oG8r21nQefzejX4801x",
     "pay_rate": "https://buy.stripe.com/5kQ7sLeNw5eq1ct7BJeZ20N",
     "description": "Percorso formativo per diventare istruttori ALS. Fornisce le metodologie didattiche e le tecniche di valutazione pratiche necessarie per insegnare la gestione avanzata delle emergenze cardiovascolari.",
     "link_info": "https://www.med-training.org/scopri-il-nostro-calendario-corsi/visualizza-corsi-istruttori",
-    "link_programma": "https://www.med-training.org/s/ALS-r2bt.pdf"
+    "link_programma": "https://www.med-training.org/s/ALS-r2bt.pdf",
+    "target_audience": [
+      "Professionisti sanitari con esperienza nella formazione",
+      "Aspiranti istruttori ALS"
+    ],
+    "prerequisites": [],
+    "training_method": "Formazione teorico-pratica con spiegazioni, dimostrazioni ed esercitazioni coerenti con gli argomenti del corso.",
+    "certificate_type": "Certificato National Rescue Council (NRC)",
+    "learning_outcomes": [
+      "Applicare metodologie didattiche per la formazione ALS",
+      "Condurre attività formative e simulazioni",
+      "Valutare le competenze pratiche dei partecipanti"
+    ],
+    "course_level": "Istruttore – Avanzato",
+    "language": "it"
   },
   "ils-esecutore": {
     "label": "ILS Esecutore",
-    "aliases": ["ILS Esecutore"],
+    "aliases": [
+      "ILS Esecutore"
+    ],
     "titulo": "ILS Sanitario",
     "hours": 8,
     "price_base": 180.0,
@@ -125,11 +243,28 @@
     "pay_rate": "https://buy.stripe.com/5kQ7sLeNw5eq1ct7BJeZ20N",
     "description": "Prepara i professionisti sanitari alla gestione iniziale del paziente in rapido deterioramento clinico o arresto cardiaco, stabilizzandolo in attesa dell'arrivo del team di rianimazione avanzata (ALS).",
     "link_info": "https://www.med-training.org/scopri-il-nostro-calendario-corsi/immediate-life-support",
-    "link_programma": "https://www.med-training.org/s/ILS-37e9.pdf"
+    "link_programma": "https://www.med-training.org/s/ILS-37e9.pdf",
+    "target_audience": [
+      "Medici",
+      "Infermieri",
+      "Professionisti sanitari"
+    ],
+    "prerequisites": [],
+    "training_method": "Formazione teorico-pratica con spiegazioni, dimostrazioni ed esercitazioni coerenti con gli argomenti del corso.",
+    "certificate_type": "Certificato National Rescue Council (NRC)",
+    "learning_outcomes": [
+      "Riconoscere precocemente il deterioramento clinico",
+      "Avviare la gestione iniziale del paziente critico",
+      "Stabilizzare il paziente in attesa del team ALS"
+    ],
+    "course_level": "Intermedio – Sanitario",
+    "language": "it"
   },
   "ils-soccorritore-esecutore": {
     "label": "ILS Soccorritore Esecutore",
-    "aliases": ["ILS Soccorritore Esecutore"],
+    "aliases": [
+      "ILS Soccorritore Esecutore"
+    ],
     "titulo": "ILS Soccorritore",
     "hours": 8,
     "price_base": 150.0,
@@ -141,27 +276,60 @@
     "pay_rate": "https://buy.stripe.com/5kQ7sLeNw5eq1ct7BJeZ20N",
     "description": "Rivolto a soccorritori qualificati, il corso insegna a riconoscere precocemente il paziente critico. È focalizzato sulle manovre di rianimazione, gestione delle vie aeree e supporto dinamico in emergenza.",
     "link_info": "https://www.med-training.org/scopri-il-nostro-calendario-corsi/immediate-life-support",
-    "link_programma": "https://www.med-training.org/s/ILS-37e9.pdf"
+    "link_programma": "https://www.med-training.org/s/ILS-37e9.pdf",
+    "target_audience": [
+      "Soccorritori qualificati",
+      "Operatori di emergenza"
+    ],
+    "prerequisites": [],
+    "training_method": "Formazione teorico-pratica con spiegazioni, dimostrazioni ed esercitazioni coerenti con gli argomenti del corso.",
+    "certificate_type": "Certificato National Rescue Council (NRC)",
+    "learning_outcomes": [
+      "Riconoscere precocemente i segni di criticità",
+      "Applicare le manovre di supporto previste dal percorso",
+      "Collaborare nella gestione iniziale del paziente in emergenza"
+    ],
+    "course_level": "Intermedio – Soccorritori",
+    "language": "it"
   },
   "pals-pediatric-advanced-life-support": {
     "label": "PALS – Pediatric Advanced Life Support",
-    "aliases": ["Pediatric Advanced Life Support"],
+    "aliases": [
+      "Pediatric Advanced Life Support"
+    ],
     "titulo": "Pediatric Advanced Life Support",
     "hours": 16,
-    "price_base": 550.0,
-    "vat": 121.0,
-    "total": 671.0,
+    "price_base": 500.0,
+    "vat": 110.0,
+    "total": 610.0,
     "note": "A persona",
     "pay_full": "https://buy.stripe.com/3cs6oW6P31mC0vKaFM",
     "pay_acconto": "https://buy.stripe.com/00w6oG8r21nQefzejX4801x",
     "pay_rate": "https://buy.stripe.com/5kQ7sLeNw5eq1ct7BJeZ20N",
     "description": "Formazione avanzata per il personale sanitario sulle emergenze pediatriche. Insegna a valutare e gestire neonati e bambini con insufficienza respiratoria, shock e arresto cardiaco tramite protocolli standard.",
     "link_info": "https://www.med-training.org/scopri-il-nostro-calendario-corsi/pediatric-advanced-life-support",
-    "link_programma": "https://www.med-training.org/s/PALS-ypzd.pdf"
+    "link_programma": "https://www.med-training.org/s/PALS-ypzd.pdf",
+    "target_audience": [
+      "Medici",
+      "Infermieri pediatrici",
+      "Professionisti sanitari che assistono neonati e bambini"
+    ],
+    "prerequisites": [],
+    "training_method": "Formazione teorico-pratica con spiegazioni, dimostrazioni ed esercitazioni coerenti con gli argomenti del corso.",
+    "certificate_type": "Certificato National Rescue Council (NRC)",
+    "learning_outcomes": [
+      "Valutare il paziente pediatrico in condizioni critiche",
+      "Riconoscere e gestire insufficienza respiratoria e shock",
+      "Applicare protocolli di gestione dell’arresto cardiaco pediatrico"
+    ],
+    "course_level": "Avanzato – Pediatrico",
+    "language": "it"
   },
   "pals-istruttore": {
     "label": "PALS Istruttore",
-    "aliases": ["Instructor Pediatric Advanced Life Support"],
+    "aliases": [
+      "Instructor Pediatric Advanced Life Support"
+    ],
     "titulo": "Instructor Pediatric Advanced Life Support",
     "hours": 8,
     "price_base": 550.0,
@@ -173,11 +341,27 @@
     "pay_rate": "https://buy.stripe.com/5kQ7sLeNw5eq1ct7BJeZ20N",
     "description": "Percorso formativo per aspiranti istruttori PALS. Trasferisce le competenze didattiche e relazionali necessarie per formare efficacemente il personale medico nella gestione avanzata dell'emergenza pediatrica.",
     "link_info": "https://www.med-training.org/scopri-il-nostro-calendario-corsi/visualizza-corsi-istruttori",
-    "link_programma": "https://www.med-training.org/s/PALS-ypzd.pdf"
+    "link_programma": "https://www.med-training.org/s/PALS-ypzd.pdf",
+    "target_audience": [
+      "Professionisti sanitari con esperienza nella formazione",
+      "Aspiranti istruttori PALS"
+    ],
+    "prerequisites": [],
+    "training_method": "Formazione teorico-pratica con spiegazioni, dimostrazioni ed esercitazioni coerenti con gli argomenti del corso.",
+    "certificate_type": "Certificato National Rescue Council (NRC)",
+    "learning_outcomes": [
+      "Applicare metodologie didattiche per la formazione PALS",
+      "Condurre simulazioni di emergenza pediatrica",
+      "Valutare le competenze dei partecipanti"
+    ],
+    "course_level": "Istruttore – Avanzato",
+    "language": "it"
   },
   "stop-the-bleed": {
     "label": "STOP THE BLEED",
-    "aliases": ["STOP THE BLEED"],
+    "aliases": [
+      "STOP THE BLEED"
+    ],
     "titulo": "STOP THE BLEED",
     "hours": 4,
     "price_base": 80.0,
@@ -189,11 +373,28 @@
     "pay_rate": "https://buy.stripe.com/5kQ7sLeNw5eq1ct7BJeZ20N",
     "description": "Addestra al riconoscimento rapido delle emorragie massive. Insegna le manovre salvavita fondamentali, tra cui la compressione manuale, il wound packing e l'applicazione corretta del tourniquet (laccio emostatico).",
     "link_info": "https://www.med-training.org/scopri-il-nostro-calendario-corsi/stop-the-bleed",
-    "link_programma": "https://static1.squarespace.com/static/619cb77279c0b91fab4483d1/t/68efa7a559d3ab2117883662/1760536485873/STOP+THE+BLEED+E+AVANZATO.pdf"
+    "link_programma": "https://static1.squarespace.com/static/619cb77279c0b91fab4483d1/t/68efa7a559d3ab2117883662/1760536485873/STOP+THE+BLEED+E+AVANZATO.pdf",
+    "target_audience": [
+      "Personale laico",
+      "Soccorritori",
+      "Operatori di sicurezza e primo intervento"
+    ],
+    "prerequisites": [],
+    "training_method": "Formazione teorico-pratica con spiegazioni, dimostrazioni ed esercitazioni coerenti con gli argomenti del corso.",
+    "certificate_type": "Certificato National Rescue Council (NRC)",
+    "learning_outcomes": [
+      "Riconoscere rapidamente un’emorragia potenzialmente letale",
+      "Applicare tecniche di compressione e wound packing",
+      "Conoscere l’applicazione corretta del tourniquet"
+    ],
+    "course_level": "Base",
+    "language": "it"
   },
   "stop-the-bleed-avanzato": {
     "label": "STOP THE BLEED Avanzato",
-    "aliases": ["STOP THE BLEED AVANZATO"],
+    "aliases": [
+      "STOP THE BLEED AVANZATO"
+    ],
     "titulo": "STOP THE BLEED AVANZATO",
     "hours": 8,
     "price_base": 150.0,
@@ -205,11 +406,28 @@
     "pay_rate": "https://buy.stripe.com/5kQ7sLeNw5eq1ct7BJeZ20N",
     "description": "Approfondisce le tecniche di controllo delle emorragie in scenari complessi. Prevede un addestramento intensivo sull'uso di presidi avanzati e la gestione dei traumi in contesti critici o non convenzionali.",
     "link_info": "https://www.med-training.org/scopri-il-nostro-calendario-corsi/stop-the-bleed",
-    "link_programma": "https://static1.squarespace.com/static/619cb77279c0b91fab4483d1/t/68efa7a559d3ab2117883662/1760536485873/STOP+THE+BLEED+E+AVANZATO.pdf"
+    "link_programma": "https://static1.squarespace.com/static/619cb77279c0b91fab4483d1/t/68efa7a559d3ab2117883662/1760536485873/STOP+THE+BLEED+E+AVANZATO.pdf",
+    "target_audience": [
+      "Soccorritori",
+      "Operatori sanitari",
+      "Personale con formazione di base nel controllo delle emorragie"
+    ],
+    "prerequisites": [],
+    "training_method": "Formazione teorico-pratica con spiegazioni, dimostrazioni ed esercitazioni coerenti con gli argomenti del corso.",
+    "certificate_type": "Certificato National Rescue Council (NRC)",
+    "learning_outcomes": [
+      "Gestire emorragie in scenari complessi",
+      "Selezionare e utilizzare presidi per il controllo delle emorragie",
+      "Integrare il controllo delle emorragie nella gestione del trauma"
+    ],
+    "course_level": "Avanzato",
+    "language": "it"
   },
   "phtc-base": {
     "label": "PHTC Base",
-    "aliases": ["PHTC Base"],
+    "aliases": [
+      "PHTC Base"
+    ],
     "titulo": "PHTC Base",
     "hours": 16,
     "price_base": 50.0,
@@ -221,11 +439,28 @@
     "pay_rate": "https://buy.stripe.com/5kQ7sLeNw5eq1ct7BJeZ20N",
     "description": "Formazione essenziale sul trattamento pre-ospedaliero del paziente traumatizzato. Fornisce un approccio sistematico per la valutazione rapida, la stabilizzazione delle lesioni e il trasporto in sicurezza.",
     "link_info": "https://www.med-training.org/scopri-il-nostro-calendario-corsi/prehospital-trauma-care",
-    "link_programma": "https://www.med-training.org/s/PHTC-35wf.pdf"
+    "link_programma": "https://www.med-training.org/s/PHTC-35wf.pdf",
+    "target_audience": [
+      "Soccorritori",
+      "Operatori sanitari",
+      "Personale coinvolto nell’assistenza preospedaliera"
+    ],
+    "prerequisites": [],
+    "training_method": "Formazione teorico-pratica con spiegazioni, dimostrazioni ed esercitazioni coerenti con gli argomenti del corso.",
+    "certificate_type": "Certificato National Rescue Council (NRC)",
+    "learning_outcomes": [
+      "Eseguire una valutazione sistematica del paziente traumatizzato",
+      "Riconoscere le principali condizioni traumatiche",
+      "Contribuire alla stabilizzazione e al trasporto in sicurezza"
+    ],
+    "course_level": "Base",
+    "language": "it"
   },
   "gestione-del-paziente-aggressivo-e-violento-gpav": {
     "label": "Gestione del Paziente Aggressivo e Violento (GPAV)",
-    "aliases": ["Gestione del Paziente Aggressivo e Violento"],
+    "aliases": [
+      "Gestione del Paziente Aggressivo e Violento"
+    ],
     "titulo": "Gestione del Paziente Violento",
     "hours": 8,
     "price_base": 120.0,
@@ -237,11 +472,28 @@
     "pay_rate": "https://buy.stripe.com/5kQ7sLeNw5eq1ct7BJeZ20N",
     "description": "Fornisce strumenti operativi e psicologici per prevenire e gestire le aggressioni in ambito clinico e di soccorso. Include tecniche di de-escalation verbale e procedure per la sicurezza degli operatori.",
     "link_info": "https://www.med-training.org/scopri-il-nostro-calendario-corsi/gestione-del-paziente-violento",
-    "link_programma": "https://www.med-training.org/s/GESTIONE-PAZIENTE-VIOLENTO-t5pr.pdf"
+    "link_programma": "https://www.med-training.org/s/GESTIONE-PAZIENTE-VIOLENTO-t5pr.pdf",
+    "target_audience": [
+      "Operatori sanitari",
+      "Soccorritori",
+      "Personale a contatto con utenti potenzialmente aggressivi"
+    ],
+    "prerequisites": [],
+    "training_method": "Formazione teorico-pratica con spiegazioni, dimostrazioni ed esercitazioni coerenti con gli argomenti del corso.",
+    "certificate_type": "Certificato National Rescue Council (NRC)",
+    "learning_outcomes": [
+      "Riconoscere i segnali precoci di escalation",
+      "Utilizzare tecniche di comunicazione e de-escalation",
+      "Adottare comportamenti orientati alla sicurezza degli operatori"
+    ],
+    "course_level": "Specialistico",
+    "language": "it"
   },
   "negoziatore-operativo-nope": {
     "label": "Negoziatore Operativo (NOPE)",
-    "aliases": ["NEGOZIATORE OPERATIVO"],
+    "aliases": [
+      "NEGOZIATORE OPERATIVO"
+    ],
     "titulo": "NEGOZIATORE OPERATIVO",
     "hours": 8,
     "price_base": 100.0,
@@ -253,11 +505,28 @@
     "pay_rate": "https://buy.stripe.com/5kQ7sLeNw5eq1ct7BJeZ20N",
     "description": "Sviluppa competenze comunicative avanzate per la gestione di crisi ad alta tensione. Insegna tecniche di negoziazione mirata, ascolto attivo e risoluzione dei conflitti in scenari di emergenza sul campo.",
     "link_info": "https://www.med-training.org/scopri-il-nostro-calendario-corsi/negoziazione-operativa",
-    "link_programma": "https://www.med-training.org/s/NEGOZIAZIONE-OPERATIVA-LTC.pdf"
+    "link_programma": "https://www.med-training.org/s/NEGOZIAZIONE-OPERATIVA-LTC.pdf",
+    "target_audience": [
+      "Operatori di emergenza",
+      "Soccorritori",
+      "Personale interessato alla gestione delle crisi"
+    ],
+    "prerequisites": [],
+    "training_method": "Formazione teorico-pratica con spiegazioni, dimostrazioni ed esercitazioni coerenti con gli argomenti del corso.",
+    "certificate_type": "Certificato National Rescue Council (NRC)",
+    "learning_outcomes": [
+      "Applicare tecniche di ascolto attivo",
+      "Gestire la comunicazione in situazioni di crisi",
+      "Utilizzare strategie di negoziazione e risoluzione dei conflitti"
+    ],
+    "course_level": "Specialistico",
+    "language": "it"
   },
   "prehospital-crime-scene-care-pcsc": {
     "label": "Prehospital Crime Scene Care (PCSC)",
-    "aliases": ["PREHOSPITAL CRIME SCENE CARE"],
+    "aliases": [
+      "PREHOSPITAL CRIME SCENE CARE"
+    ],
     "titulo": "SCENA DEL CRIMINE",
     "hours": 8,
     "price_base": 120.0,
@@ -269,11 +538,29 @@
     "pay_rate": "https://buy.stripe.com/5kQ7sLeNw5eq1ct7BJeZ20N",
     "description": "Prepara i soccorritori a operare in sicurezza all'interno della scena di un crimine. Insegna le procedure essenziali per preservare le prove forensi garantendo contemporaneamente le cure mediche al paziente.",
     "link_info": "https://www.med-training.org/scopri-il-nostro-calendario-corsi/scena-del-crimine",
-    "link_programma": "https://static1.squarespace.com/static/619cb77279c0b91fab4483d1/t/68efa67e3127f4582be0ec17/1760536190605/SCENA+DEL+CRIMINE.pdf"
+    "link_programma": "https://static1.squarespace.com/static/619cb77279c0b91fab4483d1/t/68efa67e3127f4582be0ec17/1760536190605/SCENA+DEL+CRIMINE.pdf",
+    "target_audience": [
+      "Soccorritori",
+      "Operatori sanitari in ambito preospedaliero",
+      "Personale che può intervenire su scene del crimine"
+    ],
+    "prerequisites": [],
+    "training_method": "Formazione teorico-pratica con spiegazioni, dimostrazioni ed esercitazioni coerenti con gli argomenti del corso.",
+    "certificate_type": "Certificato National Rescue Council (NRC)",
+    "learning_outcomes": [
+      "Valutare i rischi presenti sulla scena",
+      "Preservare gli elementi potenzialmente utili alle indagini",
+      "Garantire l’assistenza sanitaria nel rispetto della sicurezza e della scena"
+    ],
+    "course_level": "Specialistico",
+    "language": "it"
   },
   "istruttore-base-nrc": {
     "label": "ISTRUTTORE BASE NRC",
-    "aliases": ["ISTRUTTORE BASE NRC", "ISTRUTTORE BASE PHTC NRC"],
+    "aliases": [
+      "ISTRUTTORE BASE NRC",
+      "ISTRUTTORE BASE PHTC NRC"
+    ],
     "titulo": "ISTRUTTORE BASE NRC",
     "hours": 20,
     "price_base": 500.0,
@@ -285,11 +572,27 @@
     "pay_rate": "https://buy.stripe.com/5kQ7sLeNw5eq1ct7BJeZ20N",
     "description": "Formazione per futuri formatori nel campo del primo soccorso. Trasmette le metodologie didattiche fondamentali, le dinamiche di comunicazione d'aula e i parametri di valutazione previsti dagli standard NRC.",
     "link_info": "https://www.med-training.org/scopri-il-nostro-calendario-corsi/visualizza-corsi-istruttori",
-    "link_programma": "https://static1.squarespace.com/static/619cb77279c0b91fab4483d1/t/691707731e7b3e3d66de7db0/1763116915082/RCPUD+ISTRUTTORE+%282%29.pdf"
+    "link_programma": "https://static1.squarespace.com/static/619cb77279c0b91fab4483d1/t/691707731e7b3e3d66de7db0/1763116915082/RCPUD+ISTRUTTORE+%282%29.pdf",
+    "target_audience": [
+      "Professionisti e operatori con esperienza nel primo soccorso",
+      "Aspiranti istruttori NRC"
+    ],
+    "prerequisites": [],
+    "training_method": "Formazione teorico-pratica con spiegazioni, dimostrazioni ed esercitazioni coerenti con gli argomenti del corso.",
+    "certificate_type": "Certificato National Rescue Council (NRC)",
+    "learning_outcomes": [
+      "Pianificare una sessione formativa",
+      "Utilizzare tecniche di comunicazione e gestione dell’aula",
+      "Condurre esercitazioni e valutare l’apprendimento"
+    ],
+    "course_level": "Istruttore",
+    "language": "it"
   },
   "psa-aziende-a-16-ore": {
     "label": "PSA Aziende A – 16 ore",
-    "aliases": ["PSA DM 388/03 - Aziende A 16"],
+    "aliases": [
+      "PSA DM 388/03 - Aziende A 16"
+    ],
     "titulo": "PSA DM 388/03 - Aziende A - 16 Ore",
     "hours": 16,
     "price_base": 200.0,
@@ -301,11 +604,27 @@
     "pay_rate": "https://buy.stripe.com/5kQ7sLeNw5eq1ct7BJeZ20N",
     "description": "Corso di Primo Soccorso per aziende di Gruppo A (D.lgs. 81/08 e DM 388/03). Fornisce all'addetto le competenze per allertare i soccorsi, riconoscere un'emergenza sanitaria e attuare i primi interventi di base.",
     "link_info": "https://www.med-training.org/scopri-il-nostro-calendario-corsi/primo-soccorso-aziendale-aziende-fascia-a",
-    "link_programma": "https://www.med-training.org/s/PSA-16-e-agg.pdf"
+    "link_programma": "https://www.med-training.org/s/PSA-16-e-agg.pdf",
+    "target_audience": [
+      "Addetti al primo soccorso designati in aziende del Gruppo A",
+      "Datori di lavoro e responsabili della formazione aziendale"
+    ],
+    "prerequisites": [],
+    "training_method": "Formazione teorico-pratica con spiegazioni, dimostrazioni ed esercitazioni coerenti con gli argomenti del corso.",
+    "certificate_type": "Certificato National Rescue Council (NRC)",
+    "learning_outcomes": [
+      "Riconoscere un’emergenza sanitaria sul luogo di lavoro",
+      "Allertare correttamente i servizi di soccorso",
+      "Applicare gli interventi di primo soccorso previsti dalla formazione"
+    ],
+    "course_level": "Base – Aziendale",
+    "language": "it"
   },
   "psa-aziende-a-aggiornamento-6-ore": {
     "label": "PSA Aziende A – Aggiornamento 6 ore",
-    "aliases": ["PSA DM 388/03 - Aziende A Aggiornamento 6"],
+    "aliases": [
+      "PSA DM 388/03 - Aziende A Aggiornamento 6"
+    ],
     "titulo": "PSA DM 388/03 - Aziende A Aggiornamento 6 Ore",
     "hours": 6,
     "price_base": 115.0,
@@ -317,11 +636,26 @@
     "pay_rate": "https://buy.stripe.com/5kQ7sLeNw5eq1ct7BJeZ20N",
     "description": "Aggiornamento periodico obbligatorio per gli addetti al Primo Soccorso in aziende di Gruppo A. Prevede il ripasso pratico e teorico delle procedure di intervento e la gestione delle urgenze nei luoghi di lavoro.",
     "link_info": "https://www.med-training.org/scopri-il-nostro-calendario-corsi/primo-soccorso-aziendale-aziende-fascia-a",
-    "link_programma": "https://www.med-training.org/s/PSA-16-e-agg.pdf"
+    "link_programma": "https://www.med-training.org/s/PSA-16-e-agg.pdf",
+    "target_audience": [
+      "Addetti al primo soccorso di aziende del Gruppo A già formati"
+    ],
+    "prerequisites": [],
+    "training_method": "Formazione teorico-pratica con spiegazioni, dimostrazioni ed esercitazioni coerenti con gli argomenti del corso.",
+    "certificate_type": "Certificato National Rescue Council (NRC)",
+    "learning_outcomes": [
+      "Ripassare le procedure di primo soccorso aziendale",
+      "Consolidare le abilità pratiche di intervento",
+      "Aggiornare le conoscenze nella gestione delle urgenze"
+    ],
+    "course_level": "Aggiornamento – Aziendale",
+    "language": "it"
   },
   "psa-aziende-b-c-12-ore": {
     "label": "PSA Aziende B/C – 12 ore",
-    "aliases": ["PSA DM 388/03 - Aziende B/C 12"],
+    "aliases": [
+      "PSA DM 388/03 - Aziende B/C 12"
+    ],
     "titulo": "PSA DM 388/03 - Aziende B/C - 12 Ore",
     "hours": 12,
     "price_base": 180.0,
@@ -333,11 +667,26 @@
     "pay_rate": "https://buy.stripe.com/5kQ7sLeNw5eq1ct7BJeZ20N",
     "description": "Corso di Primo Soccorso per aziende di Gruppo B e C (D.lgs. 81/08 e DM 388/03). Insegna al personale designato come assistere un infortunato e gestire malori in attesa dell'arrivo del Servizio Sanitario di Urgenza.",
     "link_info": "https://www.med-training.org/scopri-il-nostro-calendario-corsi/primo-soccorso-aziendale-aziende-fascia-b",
-    "link_programma": "https://www.med-training.org/s/PSA-12-e-agg-82gw.pdf"
+    "link_programma": "https://www.med-training.org/s/PSA-12-e-agg-82gw.pdf",
+    "target_audience": [
+      "Addetti al primo soccorso designati in aziende dei Gruppi B e C"
+    ],
+    "prerequisites": [],
+    "training_method": "Formazione teorico-pratica con spiegazioni, dimostrazioni ed esercitazioni coerenti con gli argomenti del corso.",
+    "certificate_type": "Certificato National Rescue Council (NRC)",
+    "learning_outcomes": [
+      "Riconoscere un infortunio o malore sul luogo di lavoro",
+      "Allertare i servizi di emergenza",
+      "Prestare la prima assistenza in attesa dei soccorsi"
+    ],
+    "course_level": "Base – Aziendale",
+    "language": "it"
   },
   "psa-aziende-b-c-aggiornamento-4-ore": {
     "label": "PSA Aziende B/C – Aggiornamento 4 ore",
-    "aliases": ["PSA DM 388/03 - Aziende B/C Aggiornamento 4"],
+    "aliases": [
+      "PSA DM 388/03 - Aziende B/C Aggiornamento 4"
+    ],
     "titulo": "PSA DM 388/03 - Aziende B/C Aggiornamento 4 Ore",
     "hours": 4,
     "price_base": 100.0,
@@ -349,11 +698,26 @@
     "pay_rate": "https://buy.stripe.com/5kQ7sLeNw5eq1ct7BJeZ20N",
     "description": "Aggiornamento triennale obbligatorio per gli addetti al Primo Soccorso in aziende di Gruppo B e C. Focalizzato sul mantenimento delle capacità pratiche di intervento rapido in caso di infortunio aziendale.",
     "link_info": "https://www.med-training.org/scopri-il-nostro-calendario-corsi/primo-soccorso-aziendale-aziende-fascia-b",
-    "link_programma": "https://www.med-training.org/s/PSA-12-e-agg-82gw.pdf"
+    "link_programma": "https://www.med-training.org/s/PSA-12-e-agg-82gw.pdf",
+    "target_audience": [
+      "Addetti al primo soccorso di aziende dei Gruppi B e C già formati"
+    ],
+    "prerequisites": [],
+    "training_method": "Formazione teorico-pratica con spiegazioni, dimostrazioni ed esercitazioni coerenti con gli argomenti del corso.",
+    "certificate_type": "Certificato National Rescue Council (NRC)",
+    "learning_outcomes": [
+      "Ripassare le procedure di primo soccorso",
+      "Mantenere le capacità pratiche di intervento",
+      "Riconoscere le priorità nella gestione di un infortunio"
+    ],
+    "course_level": "Aggiornamento – Aziendale",
+    "language": "it"
   },
   "assistenza-al-parto-extra-ospedaliero": {
     "label": "Assistenza al Parto Extra-ospedaliero",
-    "aliases": ["010/APE - Assistenza al Parto Extra-ospedaliero [16]"],
+    "aliases": [
+      "010/APE - Assistenza al Parto Extra-ospedaliero [16]"
+    ],
     "titulo": "Assistenza al Parto Extra-ospedaliero",
     "hours": 8,
     "price_base": 150.0,
@@ -365,7 +729,22 @@
     "pay_rate": "https://buy.stripe.com/5kQ7sLeNw5eq1ct7BJeZ20N",
     "description": "Fornisce ai soccorritori le competenze tecniche per gestire un parto imminente al di fuori dell'ospedale. Include le procedure di primo supporto alla madre, l'assistenza al neonato e la gestione delle complicanze.",
     "link_info": "https://www.med-training.org/scopri-il-nostro-calendario-corsi/scena-del-crimine",
-    "link_programma": ""
+    "link_programma": "",
+    "target_audience": [
+      "Soccorritori",
+      "Operatori sanitari",
+      "Personale coinvolto nell’assistenza extra-ospedaliera"
+    ],
+    "prerequisites": [],
+    "training_method": "Formazione teorico-pratica con spiegazioni, dimostrazioni ed esercitazioni coerenti con gli argomenti del corso.",
+    "certificate_type": "Certificato National Rescue Council (NRC)",
+    "learning_outcomes": [
+      "Riconoscere i segni di un parto imminente",
+      "Prestare il primo supporto alla madre e al neonato",
+      "Riconoscere le principali complicanze durante il parto extra-ospedaliero"
+    ],
+    "course_level": "Specialistico",
+    "language": "it"
   },
   "interpretazione-e-lettura-ecg-base-eme": {
     "label": "Interpretazione e Lettura dell' ECG di base in Eme",
@@ -387,6 +766,22 @@
     "pay_rate": "https://buy.stripe.com/5kQ7sLeNw5eq1ct7BJeZ20N",
     "description": "Fornisce le competenze teorico-pratiche per l'interpretazione e la lettura dell'ECG di base, focalizzandosi sul riconoscimento precoce delle anomalie in contesti di emergenza.",
     "link_info": "https://www.med-training.org/scopri-il-nostro-calendario-corsi/interpretazione-e-lettura-ecg",
-    "link_programma": "https://www.med-training.org/s/lettura-ECG-in-emergenza.pdf"
+    "link_programma": "https://www.med-training.org/s/lettura-ECG-in-emergenza.pdf",
+    "target_audience": [
+      "Medici",
+      "Infermieri",
+      "Professionisti sanitari",
+      "Operatori che necessitano di competenze di lettura ECG"
+    ],
+    "prerequisites": [],
+    "training_method": "Formazione teorico-pratica con spiegazioni, dimostrazioni ed esercitazioni coerenti con gli argomenti del corso.",
+    "certificate_type": "Certificato National Rescue Council (NRC)",
+    "learning_outcomes": [
+      "Conoscere gli elementi fondamentali del tracciato ECG",
+      "Riconoscere le principali anomalie elettrocardiografiche",
+      "Correlare la lettura di base dell’ECG al contesto di emergenza"
+    ],
+    "course_level": "Base – Sanitario",
+    "language": "it"
   }
 }
