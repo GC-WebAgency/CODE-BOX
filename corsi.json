@@ -230,7 +230,7 @@
   "ils-esecutore": {
     "label": "ILS Esecutore",
     "aliases": [
-      "ILS Sanitario"
+      "Immediate Life Support"
     ],
     "titulo": "ILS Sanitario",
     "hours": 8,
